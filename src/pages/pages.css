@@ -1,0 +1,27 @@
+/* pages.css */
+
+.home-container {
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - 140px); /* Account for header and bottom nav */
+}
+
+/* Status colors used globally in components/badges */
+.bg-working { background-color: var(--color-working); }
+.bg-busy { background-color: var(--color-busy); }
+.bg-offline { background-color: var(--color-offline); }
+
+.animate-in {
+  animation: animateIn var(--transition-normal) forwards;
+}
+
+@keyframes animateIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
